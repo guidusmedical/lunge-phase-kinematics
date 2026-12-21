@@ -1,0 +1,13 @@
+Phase,Weapon,n_subjects,mean,sd
+Loading,Epee,12,24.433,1.1274
+Loading,Foil,12,24.985,0.96182
+Loading,Saber,12,25.26,1.6211
+Propulsion,Epee,12,30.653,1.9132
+Propulsion,Foil,12,29.94,1.901
+Propulsion,Saber,12,29.385,1.4254
+Landing preparation,Epee,12,17.278,2.1314
+Landing preparation,Foil,12,16.953,1.9215
+Landing preparation,Saber,12,17.988,1.9578
+Absorption,Epee,12,27.635,1.3141
+Absorption,Foil,12,28.122,1.447
+Absorption,Saber,12,27.367,1.5664

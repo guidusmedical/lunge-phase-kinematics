@@ -1,0 +1,73 @@
+Outcome,Joint,Phase,Weapon,n_subjects,mean,sd
+NetChange,BackKnee_Flex,Loading,Epee,12,4.5993,9.9289
+NetChange,BackKnee_Flex,Loading,Foil,12,4.5367,6.226
+NetChange,BackKnee_Flex,Loading,Saber,12,4.7333,5.1428
+NetChange,BackKnee_Flex,Propulsion,Epee,12,-34.468,8.7963
+NetChange,BackKnee_Flex,Propulsion,Foil,12,-35.591,11.385
+NetChange,BackKnee_Flex,Propulsion,Saber,12,-19.694,7.0361
+NetChange,BackKnee_Flex,Landing preparation,Epee,12,-5.6815,6.6773
+NetChange,BackKnee_Flex,Landing preparation,Foil,12,-5.3637,4.8294
+NetChange,BackKnee_Flex,Landing preparation,Saber,12,-4.7068,7.1536
+NetChange,BackKnee_Flex,Absorption,Epee,12,5.1093,8.1322
+NetChange,BackKnee_Flex,Absorption,Foil,12,7.3552,6.9595
+NetChange,BackKnee_Flex,Absorption,Saber,12,1.6338,6.6961
+NetChange,FrontKnee_Flex,Loading,Epee,12,16.336,4.8671
+NetChange,FrontKnee_Flex,Loading,Foil,12,15.181,8.7257
+NetChange,FrontKnee_Flex,Loading,Saber,12,14.41,5.8995
+NetChange,FrontKnee_Flex,Propulsion,Epee,12,-52.464,2.9961
+NetChange,FrontKnee_Flex,Propulsion,Foil,12,-52.2,10.93
+NetChange,FrontKnee_Flex,Propulsion,Saber,12,-55.384,12.233
+NetChange,FrontKnee_Flex,Landing preparation,Epee,12,25.828,4.4635
+NetChange,FrontKnee_Flex,Landing preparation,Foil,12,21.767,8.6062
+NetChange,FrontKnee_Flex,Landing preparation,Saber,12,28.606,3.859
+NetChange,FrontKnee_Flex,Absorption,Epee,12,43.066,11.426
+NetChange,FrontKnee_Flex,Absorption,Foil,12,45.855,7.6348
+NetChange,FrontKnee_Flex,Absorption,Saber,12,47.236,5.8717
+NetChange,Trunk_LatBend,Loading,Epee,12,5.812,7.2529
+NetChange,Trunk_LatBend,Loading,Foil,12,4.5457,6.4275
+NetChange,Trunk_LatBend,Loading,Saber,12,5.5587,5.4877
+NetChange,Trunk_LatBend,Propulsion,Epee,12,9.8235,13.491
+NetChange,Trunk_LatBend,Propulsion,Foil,12,8.5418,11.368
+NetChange,Trunk_LatBend,Propulsion,Saber,12,5.7823,10.152
+NetChange,Trunk_LatBend,Landing preparation,Epee,12,5.804,4.2628
+NetChange,Trunk_LatBend,Landing preparation,Foil,12,3.6248,4.2032
+NetChange,Trunk_LatBend,Landing preparation,Saber,12,5.7653,7.166
+NetChange,Trunk_LatBend,Absorption,Epee,12,2.8943,7.6414
+NetChange,Trunk_LatBend,Absorption,Foil,12,4.9393,8.6309
+NetChange,Trunk_LatBend,Absorption,Saber,12,7.7403,9.0517
+PeakVel,BackKnee_Flex,Loading,Epee,12,136.25,24.456
+PeakVel,BackKnee_Flex,Loading,Foil,12,122.42,22.28
+PeakVel,BackKnee_Flex,Loading,Saber,12,122.64,20.848
+PeakVel,BackKnee_Flex,Propulsion,Epee,12,-236.68,32.561
+PeakVel,BackKnee_Flex,Propulsion,Foil,12,-234.9,46.118
+PeakVel,BackKnee_Flex,Propulsion,Saber,12,-176.3,28.963
+PeakVel,BackKnee_Flex,Landing preparation,Epee,12,-128.7,27.363
+PeakVel,BackKnee_Flex,Landing preparation,Foil,12,-124.92,15.605
+PeakVel,BackKnee_Flex,Landing preparation,Saber,12,-125.36,23.537
+PeakVel,BackKnee_Flex,Absorption,Epee,12,128.8,21.572
+PeakVel,BackKnee_Flex,Absorption,Foil,12,128.28,25.96
+PeakVel,BackKnee_Flex,Absorption,Saber,12,120.23,25.697
+PeakVel,FrontKnee_Flex,Loading,Epee,12,165.44,26.832
+PeakVel,FrontKnee_Flex,Loading,Foil,12,160.84,37.241
+PeakVel,FrontKnee_Flex,Loading,Saber,12,158.6,30.355
+PeakVel,FrontKnee_Flex,Propulsion,Epee,12,-306.04,19.454
+PeakVel,FrontKnee_Flex,Propulsion,Foil,12,-306.42,39.402
+PeakVel,FrontKnee_Flex,Propulsion,Saber,12,-324.56,57.615
+PeakVel,FrontKnee_Flex,Landing preparation,Epee,12,201.78,24.78
+PeakVel,FrontKnee_Flex,Landing preparation,Foil,12,186.07,40.229
+PeakVel,FrontKnee_Flex,Landing preparation,Saber,12,215.56,23.135
+PeakVel,FrontKnee_Flex,Absorption,Epee,12,275.17,48.25
+PeakVel,FrontKnee_Flex,Absorption,Foil,12,289.25,26.965
+PeakVel,FrontKnee_Flex,Absorption,Saber,12,286.69,27.199
+PeakVel,Trunk_LatBend,Loading,Epee,12,133.98,20.916
+PeakVel,Trunk_LatBend,Loading,Foil,12,122.12,22.644
+PeakVel,Trunk_LatBend,Loading,Saber,12,132.07,18.823
+PeakVel,Trunk_LatBend,Propulsion,Epee,12,161.28,27.05
+PeakVel,Trunk_LatBend,Propulsion,Foil,12,144.44,40.035
+PeakVel,Trunk_LatBend,Propulsion,Saber,12,144.12,27.063
+PeakVel,Trunk_LatBend,Landing preparation,Epee,12,122.58,20.28
+PeakVel,Trunk_LatBend,Landing preparation,Foil,12,121.59,14.673
+PeakVel,Trunk_LatBend,Landing preparation,Saber,12,131.84,22.922
+PeakVel,Trunk_LatBend,Absorption,Epee,12,129.8,20.144
+PeakVel,Trunk_LatBend,Absorption,Foil,12,128.32,26.808
+PeakVel,Trunk_LatBend,Absorption,Saber,12,135.83,27.325

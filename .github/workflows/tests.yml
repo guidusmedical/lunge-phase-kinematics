@@ -1,0 +1,14 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install R and packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends r-base-core r-cran-dplyr r-cran-tidyr \
+            r-cran-readr r-cran-nlme r-cran-emmeans r-cran-ggplot2 r-cran-testthat r-cran-tibble
+      - run: Rscript tests/testthat.R
+      - run: Rscript scripts/run_analysis.R

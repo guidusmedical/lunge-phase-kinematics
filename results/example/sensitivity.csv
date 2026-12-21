@@ -1,0 +1,7 @@
+Outcome,Joint,removed,p,p_without_extremes,p_BH,p_BH_without_extremes,conclusion_changed
+NetChange,FrontKnee_Flex,3,0.20036,0.20541,0.30054,0.30811,FALSE
+PeakVel,FrontKnee_Flex,1,0.23847,0.21627,0.35771,0.3244,FALSE
+NetChange,BackKnee_Flex,1,5.2482e-4,4.6054e-4,0.0015745,0.0013816,FALSE
+PeakVel,BackKnee_Flex,0,5.0658e-4,5.0658e-4,0.0015197,0.0015197,FALSE
+NetChange,Trunk_LatBend,0,0.78821,0.78821,0.78821,0.78821,FALSE
+PeakVel,Trunk_LatBend,2,0.71077,0.61309,0.71077,0.61309,FALSE

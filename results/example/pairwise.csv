@@ -1,0 +1,121 @@
+Outcome,Joint,Factor,Phase,Contrast,Estimate,SE,p_tukey,open,significant
+NetChange,BackKnee_Flex,CompLevel,Loading,International - National,-3.3579,2.509,0.18967,FALSE,FALSE
+NetChange,BackKnee_Flex,CompLevel,Propulsion,International - National,-4.2412,4.0975,0.30795,FALSE,FALSE
+NetChange,BackKnee_Flex,CompLevel,Landing preparation,International - National,-1.7843,2.1785,0.41847,FALSE,FALSE
+NetChange,BackKnee_Flex,CompLevel,Absorption,International - National,-2.3922,2.6483,0.37272,FALSE,FALSE
+NetChange,BackKnee_Flex,Sex,Loading,F - M,-3.0956,2.3683,0.19995,FALSE,FALSE
+NetChange,BackKnee_Flex,Sex,Propulsion,F - M,-3.2106,3.8847,0.4143,FALSE,FALSE
+NetChange,BackKnee_Flex,Sex,Landing preparation,F - M,-3.162,2.002,0.12351,FALSE,FALSE
+NetChange,BackKnee_Flex,Sex,Absorption,F - M,-3.8867,2.4373,0.12004,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Loading,Epee - Foil,0.062667,3.0168,0.99976,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Loading,Epee - Saber,-0.134,3.0168,0.99891,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Loading,Foil - Saber,-0.19667,3.0168,0.99766,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Propulsion,Epee - Foil,1.1232,3.7745,0.95243,TRUE,FALSE
+NetChange,BackKnee_Flex,Weapon,Propulsion,Epee - Saber,-14.774,3.7745,0.0012173,TRUE,TRUE
+NetChange,BackKnee_Flex,Weapon,Propulsion,Foil - Saber,-15.897,3.7745,5.2651e-4,TRUE,TRUE
+NetChange,BackKnee_Flex,Weapon,Landing preparation,Epee - Foil,-0.31783,2.5724,0.99162,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Landing preparation,Epee - Saber,-0.97467,2.5724,0.9241,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Landing preparation,Foil - Saber,-0.65683,2.5724,0.96474,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Absorption,Epee - Foil,-2.2458,2.9759,0.73295,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Absorption,Epee - Saber,3.4755,2.9759,0.48032,FALSE,FALSE
+NetChange,BackKnee_Flex,Weapon,Absorption,Foil - Saber,5.7213,2.9759,0.14826,FALSE,FALSE
+NetChange,FrontKnee_Flex,CompLevel,Loading,International - National,-2.9863,2.2947,0.20188,FALSE,FALSE
+NetChange,FrontKnee_Flex,CompLevel,Propulsion,International - National,-2.1707,3.3739,0.5243,FALSE,FALSE
+NetChange,FrontKnee_Flex,CompLevel,Landing preparation,International - National,1.1333,2.3258,0.62917,FALSE,FALSE
+NetChange,FrontKnee_Flex,CompLevel,Absorption,International - National,1.5664,3.0592,0.61194,FALSE,FALSE
+NetChange,FrontKnee_Flex,Sex,Loading,F - M,-0.66933,2.2138,0.76423,FALSE,FALSE
+NetChange,FrontKnee_Flex,Sex,Propulsion,F - M,0.688,3.1981,0.83095,FALSE,FALSE
+NetChange,FrontKnee_Flex,Sex,Landing preparation,F - M,3.4334,2.1201,0.11459,FALSE,FALSE
+NetChange,FrontKnee_Flex,Sex,Absorption,F - M,-3.9013,2.817,0.1751,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Loading,Epee - Foil,1.1545,2.7343,0.90669,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Loading,Epee - Saber,1.9253,2.7343,0.76275,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Loading,Foil - Saber,0.77083,2.7343,0.95719,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Propulsion,Epee - Foil,-0.26433,3.9307,0.99751,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Propulsion,Epee - Saber,2.9195,3.9307,0.74006,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Propulsion,Foil - Saber,3.1838,3.9307,0.69956,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Landing preparation,Epee - Foil,4.0603,2.4594,0.23913,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Landing preparation,Epee - Saber,-2.7782,2.4594,0.50302,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Landing preparation,Foil - Saber,-6.8385,2.4594,0.023543,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Absorption,Epee - Foil,-2.7887,3.5218,0.71059,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Absorption,Epee - Saber,-4.17,3.5218,0.47084,FALSE,FALSE
+NetChange,FrontKnee_Flex,Weapon,Absorption,Foil - Saber,-1.3813,3.5218,0.91891,FALSE,FALSE
+NetChange,Trunk_LatBend,CompLevel,Loading,International - National,-0.96392,2.2425,0.67003,FALSE,FALSE
+NetChange,Trunk_LatBend,CompLevel,Propulsion,International - National,-4.3466,4.0704,0.29311,FALSE,FALSE
+NetChange,Trunk_LatBend,CompLevel,Landing preparation,International - National,0.12692,1.9132,0.9475,FALSE,FALSE
+NetChange,Trunk_LatBend,CompLevel,Absorption,International - National,-1.3905,3.025,0.64868,FALSE,FALSE
+NetChange,Trunk_LatBend,Sex,Loading,F - M,-0.86933,2.1145,0.68356,FALSE,FALSE
+NetChange,Trunk_LatBend,Sex,Propulsion,F - M,6.6736,3.7308,0.082561,FALSE,FALSE
+NetChange,Trunk_LatBend,Sex,Landing preparation,F - M,-0.90078,1.7979,0.61959,FALSE,FALSE
+NetChange,Trunk_LatBend,Sex,Absorption,F - M,0.18644,2.8608,0.94842,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Loading,Epee - Foil,1.2663,2.6245,0.88003,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Loading,Epee - Saber,0.25333,2.6245,0.99488,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Loading,Foil - Saber,-1.013,2.6245,0.92136,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Propulsion,Epee - Foil,1.2817,4.7962,0.96145,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Propulsion,Epee - Saber,4.0412,4.7962,0.6796,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Propulsion,Foil - Saber,2.7595,4.7962,0.83413,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Landing preparation,Epee - Foil,2.1792,2.2004,0.58804,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Landing preparation,Epee - Saber,0.038667,2.2004,0.99983,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Landing preparation,Foil - Saber,-2.1405,2.2004,0.59893,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Absorption,Epee - Foil,-2.045,3.4543,0.82534,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Absorption,Epee - Saber,-4.846,3.4543,0.35106,FALSE,FALSE
+NetChange,Trunk_LatBend,Weapon,Absorption,Foil - Saber,-2.801,3.4543,0.69902,FALSE,FALSE
+PeakVel,BackKnee_Flex,CompLevel,Loading,International - National,-3.9017,8.1711,0.63607,FALSE,FALSE
+PeakVel,BackKnee_Flex,CompLevel,Propulsion,International - National,-17.304,16.079,0.28941,FALSE,FALSE
+PeakVel,BackKnee_Flex,CompLevel,Landing preparation,International - National,5.1033,7.8659,0.52083,FALSE,FALSE
+PeakVel,BackKnee_Flex,CompLevel,Absorption,International - National,-10.62,8.4398,0.21685,FALSE,FALSE
+PeakVel,BackKnee_Flex,Sex,Loading,F - M,-7.9511,7.6133,0.30368,FALSE,FALSE
+PeakVel,BackKnee_Flex,Sex,Propulsion,F - M,-15.332,15.194,0.32006,FALSE,FALSE
+PeakVel,BackKnee_Flex,Sex,Landing preparation,F - M,-0.65778,7.4657,0.93031,FALSE,FALSE
+PeakVel,BackKnee_Flex,Sex,Absorption,F - M,-14.814,7.7408,0.064093,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Loading,Epee - Foil,13.835,9.2019,0.30236,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Loading,Epee - Saber,13.612,9.2019,0.3137,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Loading,Foil - Saber,-0.22333,9.2019,0.99968,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Propulsion,Epee - Foil,-1.7767,14.944,0.99224,TRUE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Propulsion,Epee - Saber,-60.382,14.944,8.5456e-4,TRUE,TRUE
+PeakVel,BackKnee_Flex,Weapon,Propulsion,Foil - Saber,-58.605,14.944,0.0011922,TRUE,TRUE
+PeakVel,BackKnee_Flex,Weapon,Landing preparation,Epee - Foil,-3.775,9.2495,0.91252,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Landing preparation,Epee - Saber,-3.3383,9.2495,0.93086,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Landing preparation,Foil - Saber,0.43667,9.2495,0.99877,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Absorption,Epee - Foil,0.51833,9.9689,0.99851,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Absorption,Epee - Saber,8.5667,9.9689,0.66928,FALSE,FALSE
+PeakVel,BackKnee_Flex,Weapon,Absorption,Foil - Saber,8.0483,9.9689,0.70117,FALSE,FALSE
+PeakVel,FrontKnee_Flex,CompLevel,Loading,International - National,-14.585,10.83,0.18699,FALSE,FALSE
+PeakVel,FrontKnee_Flex,CompLevel,Propulsion,International - National,-13.126,14.732,0.3792,FALSE,FALSE
+PeakVel,FrontKnee_Flex,CompLevel,Landing preparation,International - National,13.853,11.203,0.22471,FALSE,FALSE
+PeakVel,FrontKnee_Flex,CompLevel,Absorption,International - National,4.2858,12.565,0.73513,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Sex,Loading,F - M,-6.6778,10.414,0.52567,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Sex,Propulsion,F - M,11.242,13.924,0.42503,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Sex,Landing preparation,F - M,20.411,10.216,0.053776,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Sex,Absorption,F - M,-22.663,11.212,0.051174,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Loading,Epee - Foil,4.6033,12.972,0.93308,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Loading,Epee - Saber,6.8417,12.972,0.85851,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Loading,Foil - Saber,2.2383,12.972,0.98373,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Propulsion,Epee - Foil,0.37833,17.081,0.99973,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Propulsion,Epee - Saber,18.52,17.081,0.53036,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Propulsion,Foil - Saber,18.142,17.081,0.54385,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Landing preparation,Epee - Foil,15.717,12.398,0.42305,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Landing preparation,Epee - Saber,-13.78,12.398,0.51389,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Landing preparation,Foil - Saber,-29.497,12.398,0.05888,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Absorption,Epee - Foil,-14.078,14.519,0.60088,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Absorption,Epee - Saber,-11.52,14.519,0.70963,FALSE,FALSE
+PeakVel,FrontKnee_Flex,Weapon,Absorption,Foil - Saber,2.5583,14.519,0.98304,FALSE,FALSE
+PeakVel,Trunk_LatBend,CompLevel,Loading,International - National,-9.5792,7.3232,0.19963,FALSE,FALSE
+PeakVel,Trunk_LatBend,CompLevel,Propulsion,International - National,-1.3675,11.51,0.90612,FALSE,FALSE
+PeakVel,Trunk_LatBend,CompLevel,Landing preparation,International - National,-1.9133,7.0215,0.78689,FALSE,FALSE
+PeakVel,Trunk_LatBend,CompLevel,Absorption,International - National,-0.79083,8.7771,0.92874,FALSE,FALSE
+PeakVel,Trunk_LatBend,Sex,Loading,F - M,4.6978,7.0286,0.5084,FALSE,FALSE
+PeakVel,Trunk_LatBend,Sex,Propulsion,F - M,32.79,9.2845,0.0012105,TRUE,TRUE
+PeakVel,Trunk_LatBend,Sex,Landing preparation,F - M,-6.4044,6.5337,0.3339,FALSE,FALSE
+PeakVel,Trunk_LatBend,Sex,Absorption,F - M,-3.3278,8.2568,0.68944,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Loading,Epee - Foil,11.852,8.5121,0.35643,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Loading,Epee - Saber,1.905,8.5121,0.97279,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Loading,Foil - Saber,-9.9467,8.5121,0.47995,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Propulsion,Epee - Foil,16.838,13.054,0.41075,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Propulsion,Epee - Saber,17.157,13.054,0.39745,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Propulsion,Foil - Saber,0.31833,13.054,0.99967,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Landing preparation,Epee - Foil,0.98833,7.9998,0.99162,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Landing preparation,Epee - Saber,-9.27,7.9998,0.48569,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Landing preparation,Foil - Saber,-10.258,7.9998,0.41494,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Absorption,Epee - Foil,1.48,10.194,0.98845,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Absorption,Epee - Saber,-6.0267,10.194,0.82578,FALSE,FALSE
+PeakVel,Trunk_LatBend,Weapon,Absorption,Foil - Saber,-7.5067,10.194,0.74384,FALSE,FALSE
