@@ -50,8 +50,8 @@ tests/        planted effect recovered, null joint stays closed, hand worked cor
 * Fencers are not randomly assigned to weapons, so differences between weapons are associations.
 * With few people in a group, a phase with no difference found may still have one.
 
-## How this was built
+## About this version
 
-This is the phase analysis from the study, reorganized with an AI coding assistant from one script into tested functions. On the real data the reorganized code gave the same p values as the original script for all 66 interaction tests and all 264 phase tests.
+This is the phase analysis from the study, reorganized from one script into tested functions. On the real data the reorganized code gave the same p values as the original script for all 66 interaction tests and all 264 phase tests.
 
 MIT License.
