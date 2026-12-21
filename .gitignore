@@ -1,0 +1,9 @@
+# Participant data never go in the repository
+data/raw/
+results/local/
+*.xlsx
+*.mat
+*.RData
+*.rds
+.Rhistory
+Rplots.pdf
